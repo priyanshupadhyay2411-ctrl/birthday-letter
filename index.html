@@ -21,7 +21,7 @@ body{
     radial-gradient(rgba(143,168,255,.16) 1.6px,transparent 1.6px),
     radial-gradient(rgba(143,168,255,.08) 1px,transparent 1px);
   background-size:30px 30px,15px 15px; background-position:0 0,7px 7px;
-  display:grid; place-items:center; padding:24px;
+  display:grid; place-items:center; padding:24px; min-height:100vh; min-height:100dvh;
 }
 [hidden]{display:none!important}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
@@ -102,6 +102,19 @@ textarea{
 .send:disabled{opacity:.45;cursor:not-allowed}
 .goback{display:block;margin:-14px 0 14px -6px;padding:8px 10px;font-weight:800;font-size:.95rem;color:#6b5b86}
 .goback:hover{color:var(--ink)}
+.sheet .to{font-weight:700}
+.bigbtn{display:block;width:100%;margin-top:14px;background:var(--navy);color:#fff;padding:15px 26px;border-radius:999px;font-family:'Nunito',sans-serif;font-weight:800;font-size:1.05rem;text-align:center;text-decoration:none}
+.bigbtn.alt{background:var(--paper);color:var(--ink)}
+.further{margin-top:22px}
+.gifts{width:min(92vw,440px);background:var(--card);border-radius:38px;padding:44px 28px 36px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.gifts h1{font-family:'Kalam',cursive;font-size:1.7rem;line-height:1.3;margin-bottom:24px}
+.tulips{position:fixed;inset:0;z-index:30;overflow:hidden;background-color:#0d1a3d;
+  background-image:radial-gradient(rgba(143,168,255,.14) 1.6px,transparent 1.6px);background-size:30px 30px}
+.tulips #tback{position:fixed;top:16px;left:16px;z-index:5;background:var(--paper);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:800;font-size:.95rem;border-radius:999px;height:auto}
+.tulips .words{position:relative;z-index:4;max-width:560px;margin:12vh auto 0;padding:0 24px;text-align:center;font-family:'Kalam',cursive;font-weight:700;font-size:clamp(1.5rem,4.6vw,2.2rem);line-height:1.4;color:#fff3f8;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.tulips svg.field{position:absolute;inset:0;width:100%;height:100%}
+.tulip{transform-box:fill-box;transform-origin:50% 100%;animation:sway 4.5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
 .msg{margin-top:12px;font-weight:800;min-height:1.4em}
 .msg.err{color:#b0264a}
 
@@ -125,19 +138,31 @@ textarea{
   <article class="sheet" id="sheet" role="dialog" aria-label="Your letter">
     <button class="close" id="close" aria-label="Close letter">&times;</button>
 
-    <p>Yo wsg pred HAPPY BIRTHDAY!!!!!!!!!!!!!!! Your bitchass is finally 20 and you are finally in da unc stage of your life. Now it’s gon get serious and all. Life, expectations, wagera wagera but don’t take it all in a way where you’re scared to face all this and don’t be. Even if you’re not ready for the day, it cannot always be night (saw my kanye ref there? (ik this is not consoling enough but get the feeling not the word).</p>
+    <p class="to">To the most radiant stinky gorgeous and bitchy lovely cute hot annoying girlfriend,</p>
 
-    <p>Ik it’s been only been 10 months since we know each other and 5 of them, we’ve been dating (best decision) but ik you enough that ik you’ll do absolutely amazing in your 20s and you’ll achieve whatever you wish to achieve and not the happiest (I’ll keep you grounded on that, I hate you I don’t want you to be happy) person.</p>
+    <p>HAPPY BIRTHDAY my babyyyy! Lessss fucking gooooo. You're fucking 20 years old you unc. You fucking unc. 20 years that's crazy bro I can't believe it</p>
 
-    <p>As I heard from Ankur Warikoo once that 20s is the age to explore and you should explore yourself and understand what you want from life so do that too and don’t just fuck yourself in the work. (Don’t explore dating options, keep me pls). Ik mai gyaan chod rha hu but I barely write to people and idk what to write I just know how to write long ass messages (wish I had this skill in writing exams but whatever).</p>
+    <p>I've hardly known you for a year but the amount of time that I have been with you has been the best time of my life. I can just say that one thing, not one thing. I will say multiple things as always but genuinely, you're the best person in my life. I hate the fact that I cannot be a part of your celebration. I mean I am a part, a small part, virtually. Can't be there and I hope someday in the future we will be able to celebrate it together.</p>
 
-    <p>You’re the first person outside my family who is really close to me who is also turning 20. I just feel so proud seeing old people turning old like bro they got so much fucking experience in their life and these fuckers will share their wisdom with me on sm master oogway shi.</p>
+    <p>Now let's do some gyaan chudai because that's what I like. You're 20 years old now. This is an age where you should explore. Given by Ankur Warikoo ofc, not me. I really want you to explore, to understand, to do things, to do everything, and grow as a person and live happily. Not just focus so much on your career that you fuck up yourself but I really want you to be successful as well.</p>
 
-    <p>Start earning buy me shit and live happily anika I genuinely am so happy that you’re stepping in an age where there is high unemployment, ai bubble and too many creeps like me creeping around especially on linkedin but don’t let anything come in the way between you and your constipated ass, y’all work in synchronization. Learn to cook bhenchod you’ll die alone also it’ll help in being an achi bahu in the future, time is coming. ALL ROADS LEAD TO YOUR _______.</p>
+    <p>I know that you will do great. You have that fucking will. You have that thing in you, you can do whatever you want. You'll do great, you'll be successful, you'll be happy and you'll just not have length in your life, you'll also have the width in your life. You understand that? Yeah, but don't take it literally that you'll be a tall fat bitch. Not in that sense but yeah it would be funny if you were a tall fat bitch.</p>
 
-    <p>Imma end this shi I can’t write anything else for now I could’ve written better but ig I get conscious while writing so I forget a lot of shit that I want to write, critically review this message and send me the review later with rating out of 5 stars at the end and your remarks on this letter you’ll have the space to write so take your time to write. I LOVE YOU SO MUCH ANIKA I CAN’T WAIT FOR YOU TO TURN 21. And it’s not because of what you think (it is) but because I can keep throwing 21 savage references on you. Pardon my english grammar. Lih Lah Luh</p>
+    <p>Anyway, one more thing is that whenever, even if you are in your 20s, 30s, 40s, even if we are together or we are not together, whatever it is, Anika, whenever you feel like that, it is getting hard for you or it's too much and you have too much emotional baggage on you, you can always, always come up to me. You can always find me time after time I'll be there for you no matter what.</p>
 
-    <p class="sig">- Da real goat</p>
+    <p>I know you can do everything by yourself because you are capable enough to do it but if you need me, I am always here for you. I will always support you and I will always root for you. I will always be there for you no matter what.</p>
+
+    <p>Whenever we are on dates, I'm very happy and also when we are on a call, on text, or whatever. I hate it when we are fighting or when we are not talking to each other. I hate that a lot. It cannot always be sunshine and rainbows, right?</p>
+
+    <p>Ever since your bitch has asked me for notes, my life has always been sunshine and rainbows and I'm glad. I'm glad that it had happened.</p>
+
+    <p>Anika, genuinely speaking, I love you a lot. You are very very very important to me and I'm grateful that I am a part of your this small, big, whatever sort of celebration. Just being a part of your life is something I am grateful for and you being a part of my life is something that I am very grateful for as well. Lmk when you're home I might send you something and do not say no fucker.</p>
+
+    <p>Genuinely you are a goat but of course I'll not accept it. Fuck you. I really want to spend more time with you. I don't know what else. I'm very blank right now about what else to say because I was prepared. I had so many things in my mind to write but I'm not able to. It's a little difficult now. I forgot a lot of things to add that I wanted to add.</p>
+
+    <p>Pretty much it. I think I'll sum it up here. Anika, once again, happy 20th birthday. I love you a lot. I hope you do great in your life. Go enjoy your day, drink some alcohol, and have fun. I hope you have a really great day, really great year, really great life. I love you and I'll always be there for you whenever you need me. Bye bye. Happy birthday!!!</p>
+
+    <p class="sig">From da real goat</p>
 
     <button class="next" id="next">Review this letter</button>
   </article>
@@ -157,7 +182,28 @@ textarea{
   <div id="thanks" hidden>
     <h1>Review sent.</h1>
     <p>Happy birthday again, Pred.</p>
+    <button class="bigbtn further" id="further">Move further</button>
   </div>
+</section>
+
+<section class="gifts" id="gifts" hidden>
+  <h1>Final two more gifts for you, and I promise there's nothing more to this.</h1>
+  <button class="bigbtn" id="tulipbtn">Tulips</button>
+  <a class="bigbtn alt" id="spotify" href="https://open.spotify.com/playlist/63iHIOfWUj5NrFamFq3XMY?si=e84db9a0b80e47fb&amp;pt=5ceb74fb14e4d9f61b87034476b508f7" target="_blank" rel="noopener noreferrer">Click here</a>
+</section>
+
+<section class="tulips" id="tulips" hidden>
+  <button class="bigbtn" id="tback" style="width:auto;margin:0">&larr; Back</button>
+  <svg class="field" id="field" aria-hidden="true">
+    <defs>
+      <filter id="doodle" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"/>
+      </filter>
+    </defs>
+    <g id="flowers" filter="url(#doodle)"></g>
+  </svg>
+  <p class="words">I cannot buy you tulips right now, but I can give you a web page worth of tulips because you deserve it.</p>
 </section>
 
 <script>
@@ -243,6 +289,56 @@ $('#send').addEventListener('click', async () => {
     btn.disabled = false;
   }
 });
+
+/* move further -> two gifts */
+$('#further').addEventListener('click', () => {
+  $('#rate').hidden = true;
+  $('#gifts').hidden = false;
+});
+$('#tulipbtn').addEventListener('click', () => {
+  $('#tulips').hidden = false;
+  document.body.style.overflow = 'hidden';
+  drawTulips();
+});
+$('#tback').addEventListener('click', () => {
+  $('#tulips').hidden = true;
+  document.body.style.overflow = '';
+});
+
+/* doodled tulips */
+const heads = ['#ff7eb6','#ffb3d1','#ff5c8a','#ffd166','#fff0a8','#c9a7ff','#ff9a76','#f8f4ff'];
+let tulipsDrawn = false, lastW = 0;
+function drawTulips(){
+  const field = $('#field'), g = $('#flowers');
+  const W = innerWidth, H = innerHeight;
+  if (tulipsDrawn && Math.abs(W - lastW) < 40) return;
+  tulipsDrawn = true; lastW = W;
+  g.innerHTML = '';
+  const small = W < 600;
+  const count = small ? 16 : Math.round(W / 45);
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const out = [];
+  for (let i = 0; i < count; i++) {
+    const x = (i + 0.5) / count * W + rnd(-18, 18);
+    const row = i % 3;                       // three depth rows, back to front
+    const stemH = rnd(H * 0.22, H * 0.5) + (2 - row) * 0;
+    const base = H + 10 - row * (small ? 18 : 26);
+    const top = base - stemH;
+    const sc = rnd(0.85, 1.35) * (small ? 0.85 : 1);
+    const c = heads[Math.floor(Math.random() * heads.length)];
+    const lean = rnd(-14, 14);
+    const dur = rnd(3.5, 6), delay = -rnd(0, 5);
+    out.push(`
+    <g class="tulip" style="animation-duration:${dur}s;animation-delay:${delay}s">
+      <path d="M${x} ${base} C ${x+lean} ${base-stemH*.4}, ${x-lean} ${base-stemH*.7}, ${x} ${top}" fill="none" stroke="#7ed9a0" stroke-width="4" stroke-linecap="round"/>
+      <path d="M${x} ${base-stemH*.15} C ${x-38*sc} ${base-stemH*.3}, ${x-42*sc} ${base-stemH*.5}, ${x-30*sc} ${base-stemH*.62} C ${x-14*sc} ${base-stemH*.5}, ${x-6*sc} ${base-stemH*.35}, ${x} ${base-stemH*.15}Z" fill="#5fc78a" stroke="#d6ffe6" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M${x-22*sc} ${top-6} C ${x-30*sc} ${top-40*sc}, ${x-18*sc} ${top-52*sc}, ${x-14*sc} ${top-56*sc} L ${x-6*sc} ${top-40*sc} L ${x} ${top-58*sc} L ${x+6*sc} ${top-40*sc} L ${x+14*sc} ${top-56*sc} C ${x+18*sc} ${top-52*sc}, ${x+30*sc} ${top-40*sc}, ${x+22*sc} ${top-6} C ${x+12*sc} ${top+10*sc}, ${x-12*sc} ${top+10*sc}, ${x-22*sc} ${top-6}Z" fill="${c}" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M${x-2} ${top-40*sc} C ${x-6*sc} ${top-22*sc}, ${x-6*sc} ${top-8*sc}, ${x-2} ${top}" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+    </g>`);
+  }
+  g.innerHTML = out.join('');
+}
+addEventListener('resize', () => { if (!$('#tulips').hidden) drawTulips(); });
 </script>
 </body>
 </html>
